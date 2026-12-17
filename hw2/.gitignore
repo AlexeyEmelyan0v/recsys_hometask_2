@@ -1,0 +1,8 @@
+/data/
+/artifacts/
+/checkpoints/
+/zen_dataset.tar.gz
+*.pt
+*.pth
+*.ckpt
+*.safetensors
